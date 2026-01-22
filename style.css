@@ -1,0 +1,86 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Background */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: "Segoe UI", Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card utama */
+.card {
+  background: white;
+  width: 380px;
+  padding: 30px 25px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  animation: fadeIn 1s ease;
+}
+
+/* Animasi masuk */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Judul */
+h1 {
+  font-size: 22px;
+  color: #222;
+  margin-bottom: 5px;
+}
+
+/* Sekolah */
+.school {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 15px;
+}
+
+/* Garis */
+hr {
+  border: none;
+  height: 1px;
+  background: #ddd;
+  margin: 15px 0;
+}
+
+/* Subjudul */
+h3 {
+  color: #555;
+  margin: 15px 0 8px;
+}
+
+/* List */
+ul {
+  list-style: none;
+  text-align: left;
+  margin-top: 5px;
+}
+
+ul li {
+  padding: 6px 0;
+  font-size: 14px;
+  color: #333;
+}
+
+/* Hover efek */
+.card:hover {
+  transform: scale(1.03);
+  transition: 0.3s;
+}
